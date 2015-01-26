@@ -1,6 +1,13 @@
 ### Please add to this list
+# How-tos
+- Interviewing Tips - Stolen from Marina's Temp Expert Syllabus
+   - [Asking Questions](https://itp.nyu.edu/temporaryexpert/texts/interview_technique/AskingQuestions.pdf)
+   - [Conducting Interviews](https://itp.nyu.edu/temporaryexpert/texts/interview_technique/conductingInterviews.pdf)
+   - [Guidance for Novices](https://itp.nyu.edu/temporaryexpert/texts/interview_technique/guidancefornoviceresearchers.pdf)
+   - [Interview Techniques](https://itp.nyu.edu/temporaryexpert/texts/interview_technique/InterviewTechniques.pdf)
+   - [Semi-Structured Interviews](https://itp.nyu.edu/temporaryexpert/texts/interview_technique/Semi_structured_interviews.pdf)
 
-# Data Resources
+# Data Sources
 
 ## The World
 - [OECD Pisa](http://www.oecd.org/pisa/home/)
