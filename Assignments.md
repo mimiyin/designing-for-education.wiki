@@ -12,5 +12,5 @@
    - Minimum of 5 minutes of discussion
    - Post your materials to your blog and link to it below.
 
-# "Lay of the Land" Research Presentation
+### "Lay of the Land" Research Presentations
    * [Title](http://yourlink.com)
