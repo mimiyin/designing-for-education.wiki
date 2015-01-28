@@ -5,8 +5,12 @@
    - Read Chapter 7 with Ponder
    - Don't annotate Chapter 23
 - Prepare your Lay of the Land Presentation for Week 2
+   - 20 minutes per group
    - Provide a cheat sheet of your learnings and the key concepts you want to get across. Make hard copies for the class.
    - Provide a roadmap of your lesson plan. Make hard copies for the class.
-   - Maximum of 5 minutes of presentation
+   - Max 7 minutes of presentation
    - Minimum of 5 minutes of discussion
- 
+   - Post your materials to your blog and link to it below.
+
+# "Lay of the Land" Research Presentation
+   * [Title](http://yourlink.com)
