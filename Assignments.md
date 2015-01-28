@@ -3,8 +3,8 @@
    - [Project Gutenberg](http://www.gutenberg.org/files/852/852-h/852-h.htm)
    - [Free Kindle Book](http://www.amazon.com/Democracy-Education-introduction-philosophy-education-ebook/dp/B0082ZJ6WS/)
    - Read Chapter 1 and make notes on paper
-   - Read Chapter 2 and share highlights and notes in our [shared Google Doc](https://docs.google.com/a/nyu.edu/spreadsheets/d/1nUZBDoLUQvWR4MaB_9_fZWQEYj_11SaEFXPV4V40E5Q/edit?usp=sharing)
-   - Read Chapter 7 with [Ponder](https://www.ponder.co/registering/?m=E67714CA1D2446449597548A2BADB0E3)
+   - Read Chapter 2 in the [Kindle App](http://www.amazon.com/Democracy-Education-introduction-philosophy-education-ebook/dp/B0082ZJ6WS/) and share highlights and notes in our [shared Google Doc](https://docs.google.com/a/nyu.edu/spreadsheets/d/1nUZBDoLUQvWR4MaB_9_fZWQEYj_11SaEFXPV4V40E5Q/edit?usp=sharing)
+   - Read Chapter 7 on [Project Gutenberg](http://www.gutenberg.org/files/852/852-h/852-h.htm) with [Ponder](https://www.ponder.co/registering/?m=E67714CA1D2446449597548A2BADB0E3)
    - Don't annotate Chapter 23
 - Prepare your Lay of the Land Presentation for Week 2
    - 20 minutes per group
