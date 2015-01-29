@@ -13,6 +13,7 @@
    - Provide a cheat sheet of your learnings and the key concepts you want to get across. Make hard copies for the class.
    - Provide a roadmap of your lesson plan. Make hard copies for the class.
    - Minimum of 5 minutes of discussion.
+   - Try out your plan at least once with your group.
    - Post your materials to your blog and link to it below.
 
 ### "Lay of the Land" Research "Thingies"
