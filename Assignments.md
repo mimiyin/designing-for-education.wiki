@@ -16,5 +16,12 @@
    - Try out your plan at least once with your group.
    - Post your materials to your blog and link to it below.
 
+### Questions from class
+   * What are different ways we can divide up this topic?
+   * What questions can this research answer?
+
 ### "Lay of the Land" Research "Thingies"
-   * [Linked Title](http://yourlink.com)
+   * [What are the demographics of education?](http://yourlink.com)
+   * [What is EdTech?](http://yourlink.com)
+   * [Does education need (digital) tech?](http://yourlink.com)
+   * [Does education need (online) tech?](http://yourlink.com)
