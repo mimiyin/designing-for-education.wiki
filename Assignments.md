@@ -1,7 +1,8 @@
 # Week 1
 - Prep for next week's speakers: Don Miller and Raquel Cardona from the NYC [Software Engineering Program](http://sepnyc.org/)
    - Read [Coding the Curriculum](http://mashable.com/2013/09/22/coding-curriculum/)
-- Read Chapters 1, 2, 7, and 23 of On Democracy and Education
+- Read Chapters 1, 2, 7, and 23 of On Democracy and Education by John Dewey
+   - [Who was John Dewey?](http://en.wikipedia.org/wiki/John_Dewey)
    - [Project Gutenberg](http://www.gutenberg.org/files/852/852-h/852-h.htm)
    - [Free Kindle Book](http://www.amazon.com/Democracy-Education-introduction-philosophy-education-ebook/dp/B0082ZJ6WS/)
    - Read Chapter 1 and make notes on paper
