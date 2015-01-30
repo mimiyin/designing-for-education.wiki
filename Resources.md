@@ -18,3 +18,5 @@
 ## NYC
 - [NYC DOE](http://schools.nyc.gov/Accountability/data/default.htm)
 
+# Product Catalogs
+- [EdSurge Product Index](https://www.edsurge.com/products/)
