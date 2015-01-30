@@ -9,7 +9,7 @@
    - Read Chapter 2 in the [Kindle App](http://www.amazon.com/Democracy-Education-introduction-philosophy-education-ebook/dp/B0082ZJ6WS/) and share highlights and notes in our [shared Google Doc](https://docs.google.com/a/nyu.edu/spreadsheets/d/1nUZBDoLUQvWR4MaB_9_fZWQEYj_11SaEFXPV4V40E5Q/edit?usp=sharing)
    - Read Chapter 7 on [Project Gutenberg](http://www.gutenberg.org/files/852/852-h/852-h.htm) with [Ponder](https://www.ponder.co/registering/?m=E67714CA1D2446449597548A2BADB0E3)
 - Prepare your Lay of the Land Presentation for Week 2
-   - 20 minutes per group
+   - 15 minutes per group
    - Provide a cheat sheet of your learnings and the key concepts you want to get across. Make hard copies for the class.
    - Provide a roadmap of your lesson plan. Make hard copies for the class.
    - Minimum of 5 minutes of discussion.
