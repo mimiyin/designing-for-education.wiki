@@ -1,4 +1,4 @@
-## Post-Mortem Rubrics: If we could this all over again, what would we do differently?
+## Post-Mortem Rubrics: If I could this all over again, what would I do differently?
 
 #### A brainstorming mechanism
 Post-mortem rubrics are quick 'n dirty ways to "brainstorm" answers to the question above.
