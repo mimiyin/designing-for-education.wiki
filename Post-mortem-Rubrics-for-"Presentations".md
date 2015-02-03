@@ -9,7 +9,7 @@ By providing a framing for the conversation, you focus people's attention on a f
 #### A low-stress time to freely reflect
 Unlike in the prep and design phase, there is no need to reach consensus in a post-mortem. It's just a time to collect feedback without judgement or having to worry about trying to solve all the problems.
 
-Consider the rubrics below. Use as many of them as are helpful or design your own!
+Consider the rubrics below. Use as many of them as are helpful or design your own! Feel free to contribute your own rubric to this list. Don't hesitate to create new categories.
 
 ### Generic Evaluations
 - More of | Less of | The same
