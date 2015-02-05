@@ -21,7 +21,7 @@
    * What questions can this research answer?
 
 ### "Lay of the Land" Research "Thingies"
-   * [What are the demographics of education?](http://yourlink.com)
+   * [What are the demographics of education?](http://www.louisminsky.com/?q=blog/design-education/hw1)
    * [What is EdTech?](http://yourlink.com)
    * [Does education need (digital) tech?](http://yourlink.com)
    * [Does education need (online) tech?](http://yourlink.com)
