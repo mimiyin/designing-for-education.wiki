@@ -38,5 +38,5 @@
 ### "Lay of the Land" Research "Thingies"
    * [What are the demographics of education?](http://www.louisminsky.com/?q=blog/design-education/hw1)
    * What is EdTech?
-   * Does education need (digital) tech?
+   * [Does education need (digital) tech?](https://docs.google.com/a/nyu.edu/drawings/d/16UC1a4F3oDlTtOxHlGqfBB9e5mvQoUPZlFYq8UrgIYA/edit)
    * Does education need (online) tech?
