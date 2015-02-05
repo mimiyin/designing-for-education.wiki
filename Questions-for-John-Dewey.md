@@ -7,3 +7,5 @@
 * When does communication fail?
 * What would John Dewey think of DIY education?
 * What are the consequences of *not* getting an education?
+
+How feasible is Dewey's vision for education?
