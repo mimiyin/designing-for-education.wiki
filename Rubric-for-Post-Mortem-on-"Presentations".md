@@ -30,6 +30,8 @@ Consider the rubrics below. Use as many of them as are helpful or design your ow
    - What did we spend too long on?
    - What did we not spend enough time on?
    - What was just right?
+- What did you expect to happen that didn't?
+- What didn't you expect to happen that did?
 
 ### Evaluating Coverage of Content
 - What was covered well?
