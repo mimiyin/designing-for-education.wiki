@@ -2,6 +2,7 @@
 * What is Dewey’s definition of community? How is it accomplished?
 * What is his definition of literacy?
 * What is his definition of communication?
+* How does Dewey's conception of education differ from that of Plato's? How does he account for the difference?
 * What is the ideal role of the worker in society?
 * When does communication fail?
 * What would John Dewey think of DIY education?
