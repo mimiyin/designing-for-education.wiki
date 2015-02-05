@@ -1,3 +1,18 @@
+# Week 2
+- Run a [post-mortem](https://github.com/mimiyin/designing-for-education/wiki/Rubric-for-Post-Mortem-on-%22Presentations%22) for your presentation. Link your 
+- Provide feedback on [Approaches to Annotation](https://docs.google.com/a/nyu.edu/spreadsheets/d/1X0j2PNKhrA5mvwekWu45uqDdpOe2JfTm2W8YobaTd9A/edit#gid=771066032)
+   - Make a copy of the spreadsheet to provide your own feedback.
+   - You can keep it anonymous or put your name to it.
+- Read Chapters 1-4, 8-10, Epilogue of Building a Better Teacher
+- [Prepare for discussion](https://github.com/mimiyin/designing-for-education/wiki/Questions-for-John-Dewey) of John Dewey on Democracy and Education for next week.
+
+
+### Post-Mortem Documentation
+   * [What are the demographics of education?](http://www.louisminsky.com/?q=blog/design-education/hw1)
+   * [What is EdTech?](http://yourlink.com)
+   * [Does education need (digital) tech?](http://yourlink.com)
+   * [Does education need (online) tech?](http://yourlink.com)
+
 # Week 1
 - Prep for next week's speakers: Don Miller and Raquel Cardona from the NYC [Software Engineering Program](http://sepnyc.org/)
    - Read [Coding the Curriculum](http://mashable.com/2013/09/22/coding-curriculum/)
