@@ -8,10 +8,10 @@
 
 
 ### Post-Mortem Documentation
-   * [What are the demographics of education?](http://www.louisminsky.com/?q=blog/design-education/hw1)
-   * [What is EdTech?](http://yourlink.com)
-   * [Does education need (digital) tech?](http://yourlink.com)
-   * [Does education need (online) tech?](http://yourlink.com)
+   * What are the demographics of education?
+   * What is EdTech?
+   * Does education need (digital) tech?
+   * Does education need (online) tech?
 
 # Week 1
 - Prep for next week's speakers: Don Miller and Raquel Cardona from the NYC [Software Engineering Program](http://sepnyc.org/)
