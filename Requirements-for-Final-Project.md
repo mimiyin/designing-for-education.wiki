@@ -16,6 +16,7 @@ You will be executing on your final proposal and organizing your final documenta
 - Identifying your target user
 
 ### Interview with or about your Target User
+- Ideally this would include a classroom observation if possible.
 - Questions
 - "A Day in the Life of" Storyboard of your Target User
 - A workflow storyboard of your user "at work"
