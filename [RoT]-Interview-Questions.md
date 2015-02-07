@@ -1,5 +1,9 @@
 Some people have lots of information but are terrible at sharing it. It’s your job to draw them out.
 
+### Establish Rapport + Context
+- Ask for their background and role
+- Provide your own background and what you're interested in getting out of the interview
+
 ### Start out broad. 
 Give the person space to find their own answer. Sometimes the best information comes out when people misunderstand your question.
 
