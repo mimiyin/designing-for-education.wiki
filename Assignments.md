@@ -2,6 +2,7 @@
 - Run a [post-mortem](https://github.com/mimiyin/designing-for-education/wiki/Rubric-for-Post-Mortem-on-%22Presentations%22) for your presentation. Link to your documentation below.
 - Read Chapters 1-4, 8-10, Epilogue of Building a Better Teacher (Focus on chapters 1-4)
 - [Prepare for discussion](https://github.com/mimiyin/designing-for-education/wiki/Questions-for-John-Dewey) of John Dewey on Democracy and Education for next week.
+- Take a peak at [CrEST](http://crest.poly.edu/)
 - [After Class] Provide feedback on [Approaches to Annotation](https://docs.google.com/a/nyu.edu/spreadsheets/d/1X0j2PNKhrA5mvwekWu45uqDdpOe2JfTm2W8YobaTd9A/edit#gid=771066032)
    - Make a copy of the spreadsheet to provide your own feedback.
    - You can keep it anonymous or put your name to it.
