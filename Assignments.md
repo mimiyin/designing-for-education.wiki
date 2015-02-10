@@ -11,7 +11,7 @@
 ### Post-Mortem Documentation
    * What are the demographics of education?
    * What is EdTech?
-   * Does education need (digital) tech?
+   * [Does education need (digital) tech](https://docs.google.com/document/d/1O-cVvYCOkjD-cPsZK9geve7vFDjIDVFgxe1wJEvzVg8/edit?usp=sharing)?
    * Does education need (online) tech?
 
 # Week 1
