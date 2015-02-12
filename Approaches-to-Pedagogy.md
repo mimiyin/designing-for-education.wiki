@@ -4,6 +4,7 @@
    - [Physically Embodying Concepts to Learn](http://blogs.tc.columbia.edu/mst/2015/01/06/mst-alumni-spotlight-dr-daniel-hoffman-ph-d-communication-media-and-learning-technologies-design-2013/)
    - [Chronicle/ Your Brain on Metaphors](http://chronicle.com/article/Your-Brain-on-Metaphors/148495/)
    - [Can Machine Learning Teach Us Something about Human Learning?](http://nautil.us/issue/6/secret-codes/teaching-me-softly)
+
 ### Early Childhood Development
    - [Roots of Empathy](http://www.rootsofempathy.org/) | [Video](https://www.youtube.com/watch?v=fvelYfCZCZs)
    - [Live Science/ Babies aren't tone-deaf](http://www.livescience.com/7663-babies-rock-roll.html)
