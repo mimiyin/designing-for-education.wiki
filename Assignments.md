@@ -12,7 +12,7 @@
    * [What are the demographics of education?](https://www.dropbox.com/s/uxfzvoji1e3c3kn/Demographics.pdf?dl=0) / [post-mortem](https://docs.google.com/a/nyu.edu/document/d/1heeBYixDM3clnkn-K0qN7d8_NN6MFGRz7l-aLAEEiSw/edit?usp=sharing)
    * What is EdTech?
    * [Does education need (digital) tech](https://docs.google.com/document/d/1O-cVvYCOkjD-cPsZK9geve7vFDjIDVFgxe1wJEvzVg8/edit?usp=sharing)?
-   * Does education need (online) tech?
+   * [Does education need (online) tech?] (https://docs.google.com/document/d/1H-NYJknX4PyZjPnDWpHkxvrNdsjbNxcSsqrQpNR586Y/edit?usp=sharing) 
 
 # Week 1
 - Prep for next week's speakers: Don Miller and Raquel Cardona from the NYC [Software Engineering Program](http://sepnyc.org/)
