@@ -9,7 +9,7 @@
 
 
 ### Post-Mortem Documentation
-   * [What are the demographics of education?](https://www.dropbox.com/s/uxfzvoji1e3c3kn/Demographics.pdf?dl=0)? 
+   * [What are the demographics of education?](https://www.dropbox.com/s/uxfzvoji1e3c3kn/Demographics.pdf?dl=0)
    * What is EdTech?
    * [Does education need (digital) tech](https://docs.google.com/document/d/1O-cVvYCOkjD-cPsZK9geve7vFDjIDVFgxe1wJEvzVg8/edit?usp=sharing)?
    * Does education need (online) tech?
