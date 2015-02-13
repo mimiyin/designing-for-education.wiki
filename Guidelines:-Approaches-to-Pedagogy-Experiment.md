@@ -1,15 +1,15 @@
 Here's a breakdown of the choices you'll need to make to design your experiment. I've used the Approaches to Annotation experiment as an example.
 
-#### Pick your user(s): Student, Teacher, Teacher as Student, Parent, Administrator
+##### Pick your user(s): Student, Teacher, Teacher as Student, Parent, Administrator
 - Student + Teacher
 
-#### Pick a context: Classroom, Homeschool, Studying / Homework, Self-directed Learning / DIY Education
+##### Pick a context: Classroom, Homeschool, Studying / Homework, Self-directed Learning / DIY Education
 - Studying / Homework + Classroom
 
-###### Pick an Approach to Pedagogy:
+#### Pick an Approach to Pedagogy:
 - Close Reading
 
-##### Define the Design Problem: Try to get specific!
+#### Define the Design Problem: Try to get specific!
 - General: How do we improve engagement with reading?
 - More specific: How do we better prepare students to discuss readings in class?
 - Most specific: How do we make the invisible process of reading
