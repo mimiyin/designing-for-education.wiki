@@ -1,7 +1,8 @@
+### Prepare a 5-Minute Presentation of your early research findings and experiment design. Try your experiment out on yourself first to work out the kinks.
+
 Here's a breakdown of the choices you'll need to make to design your experiment. I've used the Approaches to Annotation experiment as an example.
 
-# Prepare a 5-Minute Presentation...
-of your early research findings and experiment design. Try your experiment out on yourself first to work out the kinks.
+***
 
 ##### Pick your user(s): Student, Teacher, Teacher as Student, Parent, Administrator
 - <b>Annotation Experiment:</b> Student + Teacher
@@ -39,6 +40,5 @@ budget. How to make the perfect soft-boiled egg.
 
 #### Design your evaluation rubric:
 - <b>Annotation Experiment:</b>
-- I took the reasons everyone gave for
-"why you annotate" and asked for a rank order of the 3 approaches for
+- I took the reasons everyone gave for "why you annotate" and asked for a rank order of the 3 approaches for
 each reason along with any free text notes.
