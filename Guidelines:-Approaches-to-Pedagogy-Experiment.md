@@ -3,36 +3,41 @@ Here's a breakdown of the choices you'll need to make to design your experiment.
 ### Prepare a 5 minute presentation of your early research findings and experiment design. Try your experiment out on yourself first to work out the kinks.
 
 ##### Pick your user(s): Student, Teacher, Teacher as Student, Parent, Administrator
-- Student + Teacher
+- <b>Annotation Experiment:</b> Student + Teacher
 
 ##### Pick a context: Classroom, Homeschool, Studying / Homework, Self-directed Learning / DIY Education
-- Studying / Homework + Classroom
+- <b>Annotation Experiment:</b> Studying / Homework + Classroom
 
 #### Pick an Approach to Pedagogy:
-- Close Reading
+- <b>Annotation Experiment:</b> Close Reading
 
 #### Define the Design Problem: Try to get specific!
+- <b>Annotation Experiment:</b>
 - General: How do we improve engagement with reading?
 - More specific: How do we better prepare students to discuss readings in class?
 - Most specific: How do we make the invisible process of reading
 visible for both teachers and fellow students?
 
 #### Frame your research questions and present early answers:
+- <b>Annotation Experiment:</b>
 - What does it mean to do close reading? What does it mean to read well?
 - What is annotation good for? Does it help or hinder the reading process?
 - How do you assess whether someone has fully digested a text?
 
 #### Pick something to teach:
+- <b>Annotation Experiment:</b>
 - Read Chapters 1,2,7 of John Dewey's "On Democracy and Education"
 - Other examples might be: Division with fractions. Planning your personal
 budget. How to make the perfect soft-boiled egg.
 
 #### Design your experiment:
+- <b>Annotation Experiment:</b>
 - Read Chapter 1 and annotate on paper.
 - Read Chapter 2 on Kindle + Google Doc.
 - Read Chapter 7 with Ponder.
 
 #### Design your evaluation rubric:
+- <b>Annotation Experiment:</b>
 - I took the reasons everyone gave for
 "why you annotate" and asked for a rank order of the 3 approaches for
 each reason along with any free text notes.
