@@ -15,7 +15,7 @@ Here's a breakdown of the choices you'll need to make to design your experiment.
 - Most specific: How do we make the invisible process of reading
 visible for both teachers and fellow students?
 
-#### Brainstorm research questions and present early answers from your research:
+#### Frame your research questions and present early answers:
 - What does it mean to do close reading? What does it mean to read well?
 - What is annotation good for? Does it help or hinder the reading process?
 - How do you assess whether someone has fully digested a text?
