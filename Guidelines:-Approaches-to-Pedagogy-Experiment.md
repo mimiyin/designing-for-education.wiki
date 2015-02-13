@@ -3,8 +3,7 @@ Here's a breakdown of the choices you'll need to make to design your experiment.
 #### Pick your user(s): Student, Teacher, Teacher as Student, Parent, Administrator
 - Student + Teacher
 
-#### Pick a context: Classroom, Homeschool, Studying / Homework, Self-directed
-Learning / DIY Education
+#### Pick a context: Classroom, Homeschool, Studying / Homework, Self-directed Learning / DIY Education
 - Studying / Homework + Classroom
 
 ###### Pick an Approach to Pedagogy:
