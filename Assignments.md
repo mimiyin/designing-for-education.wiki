@@ -1,3 +1,12 @@
+# Week 3
+- [Pick a time to meet with me](https://itp.nyu.edu/inwiki/Signup/Mimi)
+- Pick [an approach to pedagogy](https://github.com/mimiyin/designing-for-education/wiki/Approaches-to-Pedagogy) to research.
+- Design an experiment based on what you've learned in your research.
+- Prepare a 5 presentation of your early research findings + experiment design. (You will have an opportunity to rework and re-run your experiment the following week.)
+- Learn a little about our guest: [Newsela](https://newsela.com/)
+   - Try reading one of their articles at each level. What do you think?
+   - [NPR/ Reading: The Struggle over Struggle](http://www.npr.org/blogs/ed/2014/11/13/359331057/common-core-reading-the-struggle-over-struggle)
+
 # Week 2
 - Run a [post-mortem](https://github.com/mimiyin/designing-for-education/wiki/Rubric-for-Post-Mortem-on-%22Presentations%22) for your presentation. Link to your documentation below.
 - Read Chapters 1-4, 8-10, Epilogue of Building a Better Teacher (Focus on chapters 1-4)
