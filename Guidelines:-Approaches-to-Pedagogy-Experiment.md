@@ -9,7 +9,7 @@ Here's a breakdown of the choices you'll need to make to design your experiment.
 - <b>Annotation Experiment:</b> Student + Teacher
 
 #### Pick a context: 
-- e.g. Classroom, Homeschool, Studying / Homework, Self-directed Learning / DIY Education
+- e.g. Classroom, Homeschool, Studying / Homework, Self-directed / DIY Education
 - <b>Annotation Experiment:</b> Studying / Homework + Classroom
 
 #### Pick an Approach to Pedagogy:
