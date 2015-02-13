@@ -4,10 +4,12 @@ Here's a breakdown of the choices you'll need to make to design your experiment.
 
 ***
 
-##### Pick your user(s): Student, Teacher, Teacher as Student, Parent, Administrator
+#### Pick your user(s): 
+- e.g. Student, Teacher, Teacher as Student, Parent, Administrator
 - <b>Annotation Experiment:</b> Student + Teacher
 
-##### Pick a context: Classroom, Homeschool, Studying / Homework, Self-directed Learning / DIY Education
+#### Pick a context: 
+- e.g. Classroom, Homeschool, Studying / Homework, Self-directed Learning / DIY Education
 - <b>Annotation Experiment:</b> Studying / Homework + Classroom
 
 #### Pick an Approach to Pedagogy:
