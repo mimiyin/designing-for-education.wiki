@@ -22,7 +22,7 @@ visible for both teachers and fellow students?
 
 #### Pick something to teach:
 - Read Chapters 1,2,7 of John Dewey's "On Democracy and Education"
-- Other examples: Division with fractions. Planning your personal
+- Other examples might be: Division with fractions. Planning your personal
 budget. How to make the perfect soft-boiled egg.
 
 #### Design your experiment:
