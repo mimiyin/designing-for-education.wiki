@@ -43,4 +43,4 @@ budget. How to make the perfect soft-boiled egg.
 #### Design your evaluation rubric:
 - <b>Annotation Experiment:</b>
 - I took the reasons everyone gave for "why you annotate" and asked for a rank order of the 3 approaches for
-each reason along with any free text notes.
+each reason along with any free text notes. 
