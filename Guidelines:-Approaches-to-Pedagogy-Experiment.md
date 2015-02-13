@@ -12,7 +12,7 @@ Here's a breakdown of the choices you'll need to make to design your experiment.
 - e.g. Classroom, Homeschool, Studying / Homework, Self-directed / DIY Education
 - <b>Annotation Experiment:</b> Studying / Homework + Classroom
 
-#### Pick an Approach to Pedagogy:
+#### Pick an Approach to Pedagogy: [See List](https://github.com/mimiyin/designing-for-education/wiki/Approaches-to-Pedagogy)
 - <b>Annotation Experiment:</b> Close Reading
 
 #### Define the Design Problem: Try to get specific!
