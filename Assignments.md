@@ -7,6 +7,15 @@
    - Try reading one of their articles at each level. What do you think?
    - [NPR/ Reading: The Struggle over Struggle](http://www.npr.org/blogs/ed/2014/11/13/359331057/common-core-reading-the-struggle-over-struggle)
 
+### Post your presentation materials here:
+- Aankit
+- Louis
+- Melissa
+- Jacklyn
+- Daria
+- Sharon
+- Minju
+
 # Week 2
 - Run a [post-mortem](https://github.com/mimiyin/designing-for-education/wiki/Rubric-for-Post-Mortem-on-%22Presentations%22) for your presentation. Link to your documentation below.
 - Read Chapters 1-4, 8-10, Epilogue of Building a Better Teacher (Focus on chapters 1-4)
