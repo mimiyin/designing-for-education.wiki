@@ -4,17 +4,6 @@ Here's a breakdown of the choices you'll need to make to design your experiment.
 
 ***
 
-#### Pick your user(s): 
-- e.g. Student, Teacher, Teacher as Student, Parent, Administrator
-- <b>Annotation Experiment:</b> Student + Teacher
-
-#### Pick a context: 
-- e.g. Classroom, Homeschool, Studying / Homework, Self-directed / DIY Education
-- <b>Annotation Experiment:</b> Studying / Homework + Classroom
-
-#### Pick an Approach to Pedagogy: [See List](https://github.com/mimiyin/designing-for-education/wiki/Approaches-to-Pedagogy)
-- <b>Annotation Experiment:</b> Close Reading
-
 #### Define the Design Problem: Try to get specific!
 - <b>Annotation Experiment:</b>
 - General: How do we improve engagement with reading?
@@ -22,11 +11,22 @@ Here's a breakdown of the choices you'll need to make to design your experiment.
 - Most specific: How do we make the invisible process of reading
 visible for both teachers and fellow students?
 
+#### Pick an Approach to Pedagogy: [See List](https://github.com/mimiyin/designing-for-education/wiki/Approaches-to-Pedagogy)
+- <b>Annotation Experiment:</b> Close Reading
+
 #### Frame your research questions and present early answers:
 - <b>Annotation Experiment:</b>
 - What does it mean to do close reading? What does it mean to read well?
 - What is annotation good for? Does it help or hinder the reading process?
 - How do you assess whether someone has fully digested a text?
+
+#### Pick your user(s): 
+- e.g. Student, Teacher, Teacher as Student, Parent, Administrator
+- <b>Annotation Experiment:</b> Student + Teacher
+
+#### Pick a context: 
+- e.g. Classroom, Homeschool, Studying / Homework, Self-directed / DIY Education
+- <b>Annotation Experiment:</b> Studying / Homework + Classroom
 
 #### Pick something to teach:
 - <b>Annotation Experiment:</b>
