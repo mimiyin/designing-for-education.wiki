@@ -7,8 +7,8 @@
 
 >The power of theories of action lies within the specificity of thought, in the explicit reasoning that calls attention to essential steps and checkpoints.
 
-#What makes for a defensible Theory of Action?
-Specific design parameters extracted from research. e.g. [Learnings from Building a Better Teacher](https://drive.google.com/drive/#folders/0B_lnhZP0dCt8VHZmOXczYXZGVlk). In essence, we are answering the "It depends on what?" question. You are in search of the <b>Laws of Physics</b> that govern the solution to your problem.
+#What makes for a defensible Theory of Action? Describe How.
+Specific design parameters extracted from research. e.g. [Learnings from Building a Better Teacher](https://drive.google.com/drive/#folders/0B_lnhZP0dCt8VHZmOXczYXZGVlk). In essence, we are answering the "It depends on what?" question. You are in search of the <b>Laws of Physics</b> that govern the solution to your problem. <b>The How?</b> backed by research.
 
 To flesh out the above example:
 - Communities should be organized by school as a way to encourage teachers who already know each other to talk more.
