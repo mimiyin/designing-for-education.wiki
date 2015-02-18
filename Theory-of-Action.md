@@ -7,7 +7,7 @@
 
 >The power of theories of action lies within the specificity of thought, in the explicit reasoning that calls attention to essential steps and checkpoints.
 
-#What makes a strong Theory of Action?
+#What makes for a defensible Theory of Action?
 Specific design parameters extracted from research. e.g. [Learnings from Building a Better Teacher](https://drive.google.com/drive/#folders/0B_lnhZP0dCt8VHZmOXczYXZGVlk)
 
 To flesh out the above example:
