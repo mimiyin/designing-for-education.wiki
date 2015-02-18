@@ -14,6 +14,7 @@ You will be executing on your final proposal and organizing your final documenta
 - Research learnings and takeaways
 - Identifying your target problem
 - Identifying your target user
+- Developing a [Theory of Action](https://github.com/mimiyin/designing-for-education/wiki/Theory-of-Action)
 
 ### Interview with or about your Target User
 - Ideally this would include a classroom observation if possible.
