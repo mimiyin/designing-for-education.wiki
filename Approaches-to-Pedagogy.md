@@ -21,7 +21,7 @@
 
 ### The Common Core, Higher-order Literacy, 21st C Skills 
    - <b>Listen</b> [NPR/ Greater Expectations: The Challenge of Common Core](http://www.americanradioworks.org/documentaries/greater-expectations/)
-   - [What is higher-order literacy?](http://web.archive.org/web/20090201060439/http://proliteracy.org/NetCommunity/Page.aspx?pid=370&srcid=191)
+   - [What is higher-order literacy?](http://web.archive.org/web/20090201060439/http:/proliteracy.org/NetCommunity/Page.aspx?pid=370&srcid=191)
    - [WSJ/ Bosses Seek Critical Thinking, but What is That?](http://www.wsj.com/articles/bosses-seek-critical-thinking-but-what-is-that-1413923730)
 
 ### Close Reading, Balanced Literacy, Big History
