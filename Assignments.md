@@ -1,3 +1,18 @@
+# Week 4
+- Prepare a 5-minute presentation of your answers to [these questions](https://github.com/mimiyin/designing-for-education/wiki/Guidelines:-Approaches-to-Pedagogy-Experiment)
+- <b>Describe the Workflow of Your Experiment</b> Include a clear description of your experiment. Someone else in class will present for you, so make sure your directions are clear enough that someone other than you could replicate your experiment!
+- <b>Early Learnings?</b> You’ll also have a few minutes to talk about early learnings from running your experiment. Even if you haven’t been able to experiment with other people, you should have some early intuitions based on trying the experiments out on yourself.
+
+- Post your documentation below:
+   - Aankit
+   - Daria
+   - Diego
+   - Jacklyn
+   - Louis
+   - Melissa
+   - Minju
+
+
 # Week 3
 - [Pick a time to meet with me](https://itp.nyu.edu/inwiki/Signup/Mimi)
 - Pick [an approach to pedagogy](https://github.com/mimiyin/designing-for-education/wiki/Approaches-to-Pedagogy) to research.
