@@ -8,7 +8,7 @@
    - Daria
    - Diego
    - Jacklyn
-   - Louis
+   - Louis [Programming](https://drive.google.com/a/nyu.edu/file/d/0B13c8BCv8FTYR29qYUowbW83YTQ/view?usp=sharing)
    - Melissa
    - Minju [Close reading](https://docs.google.com/a/nyu.edu/document/d/1aHz_5JRe0WxDo_XC7fsQiTYiXS-MHGrirjZj39x6aNk/edit#heading=h.4bwfb1z9wkw1)
 
