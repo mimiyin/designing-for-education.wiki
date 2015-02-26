@@ -5,7 +5,7 @@
 
 - Post your documentation below:
    - Aankit
-   - Daria
+   - Daria [Gamification] (http://dariarosedesigns.com/design-experiment-1/)
    - Diego
    - Jacklyn [PBL] (https://docs.google.com/a/nyu.edu/presentation/d/1QNLwbYGPUwbr4Ddt9duQ414HEJ0EI5QmpbfXHVq6QfQ/edit?usp=sharing)
    - Louis [Programming](https://drive.google.com/a/nyu.edu/file/d/0B13c8BCv8FTYR29qYUowbW83YTQ/view?usp=sharing)
