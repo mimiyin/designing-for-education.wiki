@@ -10,7 +10,7 @@
    - Jacklyn
    - Louis
    - Melissa
-   - Minju
+   - Minju [Close reading](https://docs.google.com/a/nyu.edu/document/d/1aHz_5JRe0WxDo_XC7fsQiTYiXS-MHGrirjZj39x6aNk/edit#heading=h.4bwfb1z9wkw1)
 
 
 # Week 3
