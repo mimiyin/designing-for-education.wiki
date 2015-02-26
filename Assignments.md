@@ -9,7 +9,7 @@
    - Diego
    - Jacklyn
    - Louis [Programming](https://drive.google.com/a/nyu.edu/file/d/0B13c8BCv8FTYR29qYUowbW83YTQ/view?usp=sharing)
-   - Melissa
+   - Melissa [Gamification] (https://docs.google.com/document/d/1-jhBFtoG170PQ4lofIncJSl1HQvBdRaT6rZX0f0QVpM/edit?usp=sharing)
    - Minju [Close reading](https://docs.google.com/a/nyu.edu/document/d/1aHz_5JRe0WxDo_XC7fsQiTYiXS-MHGrirjZj39x6aNk/edit#heading=h.4bwfb1z9wkw1)
 
 
