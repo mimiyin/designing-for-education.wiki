@@ -1,12 +1,22 @@
 # Week 5
-- (Re-)run your refined experiment. Document your assessment results.
-- Have a go at version 1 of your [Theory of Action](https://github.com/mimiyin/designing-for-education/wiki/Theory-of-Action)
+- Post results of your experiment
+   - Run your (refined) experiment. Document your assessment results.
+   - Have a go at version 1 of your [Theory of Action](https://github.com/mimiyin/designing-for-education/wiki/Theory-of-Action)
 - Reading for next week: Non-academic success factors.
    - <b>Question</b> What are takeaways you can use in your designs?
    - <b>Read</b> [NYT/ Who Get's To Graduate?](http://www.nytimes.com/2014/05/18/magazine/who-gets-to-graduate.html)
    - <b>Listen</b> [NPR/ Batman: Can a shift in expectations make a blind man see?](http://www.thisamericanlife.org/radio-archives/episode/544/batman)
    - <b>Read</b> [NYT/ Review of Willpower by John Tierney and Roy F. Baumeister](http://www.nytimes.com/2011/09/04/books/review/willpower-by-roy-f-baumeister-and-john-tierney-book-review.html?pagewanted=all&_r=0)
    - <b>Read</b> [Excerpt from "The Science of Scarcity" by Sendhil Mullainathan](http://sc.arcity.co/) 
+
+- Post your documentation below:
+   - Aankit
+   - Daria
+   - Diego
+   - Jacklyn
+   - Louis 
+   - Melissa
+   - Minju
 
 # Week 4
 - Prepare a 5-minute presentation of your answers to [these questions](https://github.com/mimiyin/designing-for-education/wiki/Guidelines:-Approaches-to-Pedagogy-Experiment)
