@@ -27,7 +27,7 @@
    - Aankit
    - Daria [Gamification] (http://dariarosedesigns.com/design-experiment-1/)
    - Diego
-   - Jacklyn [PBL] (https://docs.google.com/a/nyu.edu/presentation/d/1QNLwbYGPUwbr4Ddt9duQ414HEJ0EI5QmpbfXHVq6QfQ/edit?usp=sharing)
+   - Jacklyn [PBL] (https://docs.google.com/a/nyu.edu/presentation/d/19sFQHo1VY7p1dyIWGBIT_k3OnQyJxwpPiAumcKHCA4c/edit?usp=sharing)
    - Louis [Programming](https://drive.google.com/a/nyu.edu/file/d/0B13c8BCv8FTYR29qYUowbW83YTQ/view?usp=sharing)
    - Melissa [Gamification] (https://docs.google.com/document/d/1-jhBFtoG170PQ4lofIncJSl1HQvBdRaT6rZX0f0QVpM/edit?usp=sharing)
    - Minju [Close reading](https://docs.google.com/a/nyu.edu/document/d/1aHz_5JRe0WxDo_XC7fsQiTYiXS-MHGrirjZj39x6aNk/edit#heading=h.4bwfb1z9wkw1)
