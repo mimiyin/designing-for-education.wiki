@@ -16,7 +16,7 @@
    - Jacklyn
    - [Louis](http://www.louisminsky.com/?q=blog/design-education/initial_experiment) 
    - Melissa
-   - Minju
+   - [Minju](https://docs.google.com/a/nyu.edu/spreadsheets/d/1pPj7BIYuF_UlFvwE1DYKdhS5-B7mXeU_pxYdT6-MzgQ/edit#gid=697186074)
 
 # Week 4
 - Prepare a 5-minute presentation of your answers to [these questions](https://github.com/mimiyin/designing-for-education/wiki/Guidelines:-Approaches-to-Pedagogy-Experiment)
