@@ -14,7 +14,7 @@
    - Daria
    - Diego
    - Jacklyn
-   - Louis 
+   - [Louis](http://www.louisminsky.com/?q=blog/design-education/initial_experiment) 
    - Melissa
    - Minju
 
