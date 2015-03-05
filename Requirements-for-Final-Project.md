@@ -35,6 +35,10 @@ You will be executing on your final proposal and organizing your final documenta
 
 ### Workflow for User Interaction
 
+### System Diagram
+
+### Feature (Affordances) List for MVP: Minimum Viable Product
+
 ### Prototypes or Working Demos
 - Functional Spec or Diagram of Functionality
 - Evaluation rubric of your idea compared to status quo + similar products.
