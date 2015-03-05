@@ -13,7 +13,7 @@
    - [Aankit] (http://www.aantiks.com/2015/03/self-reflection-experiment-results/)
    - Daria
    - Diego
-   - Jacklyn
+   - [Jacklyn] (https://docs.google.com/a/nyu.edu/spreadsheets/d/1CtIO_sFlfK0nMRUZqNfuiTyyWF33sDHmqhuel4j_ZUU/edit?usp=sharing)
    - [Louis](http://www.louisminsky.com/?q=blog/design-education/initial_experiment) 
    - Melissa
    - [Minju](https://docs.google.com/a/nyu.edu/spreadsheets/d/1pPj7BIYuF_UlFvwE1DYKdhS5-B7mXeU_pxYdT6-MzgQ/edit#gid=697186074)
