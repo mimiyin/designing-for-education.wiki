@@ -10,7 +10,7 @@
    - <b>Read</b> [Excerpt from "The Science of Scarcity" by Sendhil Mullainathan](http://sc.arcity.co/) 
 
 - Post your documentation below:
-   - Aankit
+   - [Aankit] (http://www.aantiks.com/2015/03/self-reflection-experiment-results/)
    - Daria
    - Diego
    - Jacklyn
