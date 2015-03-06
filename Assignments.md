@@ -1,6 +1,7 @@
 # Week 6
 - Brainstorm interaction affordances for your Theory of Action
-- Try using a "motivation" app ([like this](http://runkeeper.com/)) for a week: What worked? What didn't work? What could have worked if it existed in the app? Did it change your behavior? How? <b>Post your results.</b>
+- Try using a "motivation" app ([like this](http://runkeeper.com/)) for a week. But it doesn’t have to be exercise-related. Could be food, restricting mobile phone use, calling your parents, anything that requires self-discipline, willpower and persistence!
+- Assess the app: What worked? What worked? What didn't work? What could have worked if it existed in the app? Did it change your behavior? How? <b>Post your results.</b>
 - Reading for next week: Assessment
    - <b>Read</b> [NYT/ The Story Behind the SAT Overhaul](http://www.nytimes.com/2014/03/09/magazine/the-story-behind-the-sat-overhaul.html)
    - <b>Read</b> [NYT/ Why Flunking Exams is Actually a Good Thing](http://www.nytimes.com/2014/09/07/magazine/why-flunking-exams-is-actually-a-good-thing.html)
