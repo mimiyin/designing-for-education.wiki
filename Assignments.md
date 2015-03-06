@@ -1,5 +1,5 @@
 # Week 6
-- Brainstorm interaction affordances for your Theory of Action
+- Brainstorm interaction affordances for your Theory of Action. Aim for at least 10.
 - Try using a "motivation" app ([like this](http://runkeeper.com/)) for a week. But it doesn’t have to be exercise-related. Could be food, restricting mobile phone use, calling your parents, anything that requires self-discipline, willpower and persistence!
 - Assess the app: What worked? What worked? What didn't work? What could have worked if it existed in the app? Did it change your behavior? How? <b>Post your results.</b>
 - Reading for next week: Assessment
