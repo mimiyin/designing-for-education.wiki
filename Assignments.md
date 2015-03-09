@@ -28,7 +28,7 @@ Post your evaluation of your "Motivation App" below.
    - <b>Read</b> [Excerpt from "The Science of Scarcity" by Sendhil Mullainathan](http://sc.arcity.co/) 
 
 - Post your documentation below:
-   - Aankit [Experiment] (http://www.aantiks.com/2015/03/self-reflection-experiment-results/) [Theory of Action] (http://www.aantiks.com/2015/03/theory-of-action/)
+   - Aankit [Experiment] (http://www.aantiks.com/2015/03/self-reflection-experiment-results/) | [Theory of Action]  (http://www.aantiks.com/2015/03/theory-of-action/)
    - Daria
    - Diego
    - [Jacklyn] (https://docs.google.com/a/nyu.edu/spreadsheets/d/1CtIO_sFlfK0nMRUZqNfuiTyyWF33sDHmqhuel4j_ZUU/edit?usp=sharing)
