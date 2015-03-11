@@ -10,7 +10,7 @@
 Post your evaluation of your "Motivation App" below.
    - Aankit
    - Daria
-   - Diego
+   - Diego [My experience with "Motivation" apps](http://diegoitp.tumblr.com/post/113358305763/my-experience-with-motivation-apps)
    - Jacklyn
    - Louis 
    - Melissa
