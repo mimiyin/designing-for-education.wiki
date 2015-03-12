@@ -11,7 +11,7 @@ Post your evaluation of your "Motivation App" below.
    - Aankit
    - Daria
    - Diego [My experience with "Motivation" apps](http://diegoitp.tumblr.com/post/113358305763/my-experience-with-motivation-apps)
-   - Jacklyn
+   - Jaclyn [Motivation App](https://docs.google.com/a/nyu.edu/document/d/1xmUJNEHB_-L0Ido35CC9_dihtTNKFjyfznCK811kiok/edit?usp=sharing)
    - Louis 
    - Melissa
    - Minju [Sleep Cycle](https://docs.google.com/a/nyu.edu/presentation/d/19zEXW2d5dOZHjyDiLZXecHknJ20TYHVNJy0fnExYrwc/edit?usp=sharing)
