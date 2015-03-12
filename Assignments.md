@@ -14,7 +14,7 @@ Post your evaluation of your "Motivation App" below.
    - Jacklyn
    - Louis 
    - Melissa
-   - Minju
+   - Minju [Sleep Cycle](https://docs.google.com/a/nyu.edu/presentation/d/19zEXW2d5dOZHjyDiLZXecHknJ20TYHVNJy0fnExYrwc/edit?usp=sharing)
 
 # Week 5
 - Post results of your experiment
