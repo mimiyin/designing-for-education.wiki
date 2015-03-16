@@ -1,3 +1,33 @@
+# Week 7: Mid-term
+- Flesh out your paper prototype and user-test it with at least 1 person outside of our class.
+   - Resources on paper prototying + user testing.
+      - [Introduction to...](http://www.lynda.com/Web-Prototyping-tutorials/What-paper-prototyping/161093/171561-4.html)
+      - [Paper Prototyping + User Testing](http://usabilitygeek.com/paper-prototyping-as-a-usability-testing-technique/)
+   - Include at least <b>3 different</b> design approaches in your test.
+   - What worked? What didn't? What needs to be re-tested? Ideas for new designs to test?
+   - Video it so you don't have to take notes during the test.
+   - Document all of the different "screens" you tested and turn it into a workflow storyboard.
+   - Post your user test results + workflow storyboard below.
+- Reading for next week: What would John Dewey Think of DIY Learning?
+   - <b>Read</b> [NPR/ The End of College](http://www.npr.org/blogs/ed/2015/03/03/390167950/prepare-for-the-end-of-college-heres-what-free-higher-ed-looks-like)
+   - <b>Read</b> [Inside HigherEd/ Udacity + San Jose](https://www.insidehighered.com/news/2013/09/12/after-weeks-delays-san-jose-state-u-releases-research-report-online-courses)
+   - <b>Listen</b> [NPR/ Ready for Work - Intro](http://www.americanradioworks.org/documentaries/ready-to-work/)
+   - [Additional Resources](https://github.com/mimiyin/designing-for-education/blob/master/2015-syllabus.md#additional-resources)
+- Guests for next week:
+   - <b>Guest</b> [Nick Parlante: Coursera, Stanford/EdX, CS101](https://www.google.com/webhp?#q=nick+parlante)
+      - <b>Register to check out</b> [Week 2 Lectures on For Loops](http://cs101-class.org/)
+      - <b>Try</b> [Week 2 Exercses - Images 3, 4, 5](http://web.stanford.edu/class/cs101/index.html)
+   - <b>Guest</b> Ben Samuels-Kalow: [Economics/Technology Teacher @Lab School of Finance and Technology in the Bronx, SEP Teacher](http://sepnyc.org/2014/03/ask-a-sep-teacher-interview-with-ben-samuels-kalow/)
+
+Post your evaluation of your "Motivation App" below.
+   - Louis
+   - Daria
+   - Melissa
+   - Minju
+   - Jaclyn
+   - Aankit
+   - Diego
+
 # Week 6
 - Brainstorm interaction affordances for your Theory of Action. Aim for at least 10.
 - Try using a "motivation" app ([like this](http://runkeeper.com/)) for a week. But it doesn’t have to be exercise-related. Could be food, restricting mobile phone use, calling your parents, anything that requires self-discipline, willpower and persistence!
