@@ -39,7 +39,7 @@ Post your user test results + workflow storyboard:
 
 Post your evaluation of your "Motivation App" below.
    - Aankit
-   - Daria
+   - Daria [Let's try another motivation app!] (http://dariarosedesigns.com/motivation-apps-do-they-work/)
    - Diego [My experience with "Motivation" apps](http://diegoitp.tumblr.com/post/113358305763/my-experience-with-motivation-apps)
    - Jaclyn [Motivation App](https://docs.google.com/a/nyu.edu/document/d/1xmUJNEHB_-L0Ido35CC9_dihtTNKFjyfznCK811kiok/edit?usp=sharing)
    - Louis [Motivation App] (http://www.louisminsky.com/?q=blog/design-education/motivation_app)
