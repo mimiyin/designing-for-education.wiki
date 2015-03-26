@@ -20,7 +20,7 @@
    - <b>Guest</b> Ben Samuels-Kalow: [Economics/Technology Teacher @Lab School of Finance and Technology in the Bronx, SEP Teacher](http://sepnyc.org/2014/03/ask-a-sep-teacher-interview-with-ben-samuels-kalow/)
 
 Post your user test results + workflow storyboard:
-   - Louis
+   - Louis [IDEs](http://www.louisminsky.com/?q=blog/design-education/web-ides)
    - Daria
    - Melissa
    - Minju
