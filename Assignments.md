@@ -22,10 +22,10 @@
 Post your user test results + workflow storyboard:
    - Louis [IDEs](http://www.louisminsky.com/?q=blog/design-education/web-ides)
    - Daria [I WAS ALMOST FIRST TO POST] (http://dariarosedesigns.com/a-journey-of-paper-prototyping/)
-   - Melissa
+   - Melissa 
    - Minju
    - Jaclyn
-   - Aankit
+   - Aankit [Aha! UI Screens] (http://www.aantiks.com/2015/03/paper-prototyping-aha/)
    - Diego
 
 # Week 6
