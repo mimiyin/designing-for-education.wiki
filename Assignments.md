@@ -22,7 +22,7 @@
 Post your user test results + workflow storyboard:
    - Louis [IDEs](http://www.louisminsky.com/?q=blog/design-education/web-ides)
    - Daria [I WAS ALMOST FIRST TO POST] (http://dariarosedesigns.com/a-journey-of-paper-prototyping/)
-   - Melissa [Vocab Aid] (http://www.jinumeli.com/VL/607)
+   - Melissa [Vocab Memorizing Aid] (http://www.jinumeli.com/VL/607)
    - Minju
    - Jaclyn
    - Aankit [Aha! UI Screens] (http://www.aantiks.com/2015/03/paper-prototyping-aha/)
