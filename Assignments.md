@@ -1,3 +1,22 @@
+# Week 8: RFP
+- Look at the [Relay RFP](https://drive.google.com/drive/u/1/#folders/0B_lnhZP0dCt8VHZmOXczYXZGVlk) | [Just the user stories.](https://drive.google.com/drive/u/1/#folders/0B_lnhZP0dCt8VHZmOXczYXZGVlk)
+- Write and post your own RFP, you will be responding to it for your final!
+   - <b>Target User:</b> Who's your primary user?
+   - <b>Level:</b> Adult learner? Middle School?
+   - <b>User Roles:</b> Who else is participating? Classmates, students, parents, administrators, friends?
+   - <b>Contexts:</b> In the classroom? On the subway? In bed? At my desk at home?
+   - <b>User stories:</b> What will all of these users be able to do in all of these various contexts? Be specific. Get technical. Distinguish between Must-haves and Nice-to-haves.
+- [Do reading for next week](https://github.com/mimiyin/designing-for-education/blob/master/2015-syllabus.md#week-9) in preparation for our guest Ben Stern from [TeachBoost](https://teachboost.com/)
+
+Post your RFPs:
+   - Louis
+   - Daria
+   - Melissa
+   - Minju
+   - Jaclyn
+   - Aankit
+   - Diego
+
 # Week 7: Mid-term
 - Flesh out your paper prototype and user-test it with at least 1 person outside of our class.
    - Resources on paper prototying + user testing.
