@@ -9,7 +9,7 @@
 - [Do reading for next week](https://github.com/mimiyin/designing-for-education/blob/master/2015-syllabus.md#week-9) in preparation for our guest Ben Stern from [TeachBoost](https://teachboost.com/)
 
 Post your RFPs:
-   - Louis
+   - Louis [RFP](http://www.louisminsky.com/?q=blog/design-education/rfp)
    - Daria
    - Melissa
    - Minju
