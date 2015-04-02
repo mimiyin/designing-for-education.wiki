@@ -14,7 +14,7 @@ Post your RFPs:
    - Melissa
    - Minju
    - Jaclyn
-   - Aankit
+   - Aankit [Aha RFP](http://www.aantiks.com/2015/04/teaching-capture-system-rfp/)
    - Diego
 
 # Week 7: Mid-term
