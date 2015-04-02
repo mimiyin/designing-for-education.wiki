@@ -13,7 +13,7 @@ Post your RFPs:
    - Daria
    - Melissa
    - Minju
-   - Jaclyn
+   - Jaclyn [RFP] (https://docs.google.com/a/nyu.edu/document/d/17B6se08DYEKIrLpviOsW7o3pcJ3x7ss_k8-i6ADdtSM/edit?usp=sharing)
    - Aankit [Aha RFP](http://www.aantiks.com/2015/04/teaching-capture-system-rfp/)
    - Diego
 
