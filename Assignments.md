@@ -1,3 +1,15 @@
+# Week 9: In-Class Experiments / User-Testing & Interview Questions
+- In-Class Experiments/User-Testing
+   - Diego
+   - Louis
+   - Jacklyn
+   - Minju
+
+- Post interview questions:
+   - Aankit
+   - Daria
+   - Melissa
+
 # Week 8: RFP
 - Look at the [Relay RFP](https://drive.google.com/drive/u/1/#folders/0B_lnhZP0dCt8VHZmOXczYXZGVlk) | [Just the user stories.](https://drive.google.com/drive/u/1/#folders/0B_lnhZP0dCt8VHZmOXczYXZGVlk)
 - Write and post your own RFP, you will be responding to it for your final!
