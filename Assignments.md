@@ -8,7 +8,7 @@
 - Post interview questions:
    - Aankit
    - Daria
-   - Melissa (https://docs.google.com/document/d/1wSzCfoqMc0PvXtu8YyUQc9inrIkvXJErAiR2L0O2Z8w/edit)
+   - [Melissa](https://docs.google.com/document/d/1wSzCfoqMc0PvXtu8YyUQc9inrIkvXJErAiR2L0O2Z8w/edit)
 
 # Week 8: RFP
 - Look at the [Relay RFP](https://drive.google.com/drive/u/1/#folders/0B_lnhZP0dCt8VHZmOXczYXZGVlk) | [Just the user stories.](https://drive.google.com/drive/u/1/#folders/0B_lnhZP0dCt8VHZmOXczYXZGVlk)
