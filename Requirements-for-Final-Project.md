@@ -9,7 +9,9 @@ You will be practicing a variety of design processes on your journey to your fin
 You will be executing on your final proposal and organizing your final documentation.
 
 # What's the deliverable?
-You can think of your final deliverable as a final design brief that walks us through your design in enough detail that someone else could conceivably build it both because your document has enough detail to be actionable _*and*_ explains enough of your research and motivation such that when questions arise, the readers of your brief can make decisions that fulfill the "spirit" of your idea.
+You can think of your final deliverable as a final design brief that describes your design in enough detail that someone else could conceivably build it both because your document has enough detail to be actionable _**and**_ explains enough of your research and motivation such that when questions arise, the readers of your brief can make decisions that fulfill the "spirit" of your idea.
+
+Your brief is also a narrative of **your design process** that walks us through how you arrived at your final design.
 
 ### Framing + Organizing Research
 - Research questions
