@@ -8,6 +8,9 @@ You will be practicing a variety of design processes on your journey to your fin
 ### Weeks 9-12
 You will be executing on your final proposal and organizing your final documentation.
 
+# What's the deliverable?
+You can think of your final deliverable as a final design brief that walks us through your design in enough detail that someone else could conceivably take your brief and build your idea both because your document has enough detail to be concrete and explains enough of your research and motivation such that when inevitable questions arise, the readers of your brief can make decisions that fulfill the "spirit" of your idea.
+
 ### Framing + Organizing Research
 - Research questions
 - Research themes
@@ -17,11 +20,10 @@ You will be executing on your final proposal and organizing your final documenta
 - Developing a [Theory of Action](https://github.com/mimiyin/designing-for-education/wiki/Theory-of-Action)
 
 ### Interview with or about your Target User
-- Ideally this would include a classroom observation if possible.
-- Questions
-- "A Day in the Life of" Storyboard of your Target User
-- A workflow storyboard of your user "at work"
-- What you learned. What you missed.
+- Your questions
+- Their answers
+- Include a Storyboard of your Target User
+- What follow-up questions you would ask if you could interview them again
 
 ### Product Comparison and Evaluation Rubric
 - a la Approaches to Annotation
@@ -31,16 +33,13 @@ You will be executing on your final proposal and organizing your final documenta
 
 ### User Test + Analysis
 
-### Storyboard for User Scenario
+### Storyboard / Workflow Diagram for User Interaction
 
-### Workflow for User Interaction
-
-### System Diagram
-
-### Feature (Affordances) List for MVP: Minimum Viable Product
+### RFP: Feature (Affordances) List for your MVP: Minimum Viable Product
 
 ### Prototypes or Working Demos
 - Functional Spec or Diagram of Functionality
 - Evaluation rubric of your idea compared to status quo + similar products.
 - If you have multiple ideas you will need to compare and contrast them in your evaluation rubric and a one-page write-up
 
+### Assessment + Data Instrumentation Plan
