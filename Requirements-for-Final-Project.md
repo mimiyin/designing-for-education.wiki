@@ -22,8 +22,8 @@ You can think of your final deliverable as a final design brief that walks us th
 ### Interview with or about your Target User
 - Your questions
 - Their answers
-- Include a Storyboard of your Target User
-- What follow-up questions you would ask if you could interview them again
+- Include a Workflow Storyboard/Diagram of your Target User's if that helps you visualize their answers.
+- What follow-up questions you would ask if you could interview them again?
 
 ### Product Comparison and Evaluation Rubric
 - a la Approaches to Annotation
