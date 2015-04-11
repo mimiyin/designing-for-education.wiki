@@ -24,8 +24,7 @@ Your Theory of Action should answer the following questions:
 - How is your solution a reflection of insights gained from your research, user interviews and testing?
 
 ### Interview with or about your Target User
-- Your questions
-- Their answers
+- Your Questions + Their Answers
 - Include a Workflow Storyboard/Diagram of your Target User's if that helps you visualize their answers.
 - What follow-up questions you would ask if you could interview them again?
 
