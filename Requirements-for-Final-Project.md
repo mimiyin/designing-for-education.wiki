@@ -17,7 +17,11 @@ You can think of your final deliverable as a final design brief that walks us th
 - Research learnings and takeaways
 - Identifying your target problem
 - Identifying your target user
-- Developing a [Theory of Action](https://github.com/mimiyin/designing-for-education/wiki/Theory-of-Action)
+
+### A "Targeted" [Theory of Action](https://github.com/mimiyin/designing-for-education/wiki/Theory-of-Action)
+Your Theory of Action should answer the following questions:
+- How does your solution solve the problem?
+- How is your solution a reflection of insights gained from your research, user interviews and testing?
 
 ### Interview with or about your Target User
 - Your questions
