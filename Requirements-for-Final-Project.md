@@ -42,7 +42,7 @@ Your Theory of Action should answer the following questions:
 ### Paper Prototype + User Test + Analysis
 - What did you prototype?
 - What were your big questions?
-- What insights did you gain?
+- What insights did you gain? Any surprises? Any confirmed hunches?
 - What needed further testing?
 
 ### RFP: Feature (Affordances) List for your MVP: Minimum Viable Product
