@@ -2,16 +2,18 @@
 
 This is a process-oriented class. So our collective mission as a class is to explore the four corners of design process in our quest to conceive of "something" meaningful for education.
 
-### Weeks 3-8
-You will be practicing a variety of design processes on your journey to your final proposal.
-
-### Weeks 9-12
-You will be executing on your final proposal and organizing your final documentation.
 
 # What's the deliverable?
-You can think of your final deliverable as a final design brief that describes your design in enough detail that someone else could conceivably build it both because your document has enough detail to be actionable _**and**_ explains enough of your research and motivation such that when questions arise, the readers of your brief can make decisions that fulfill the "spirit" of your idea.
 
-Your brief is also a narrative of **your design process** that walks us through how you arrived at your final design.
+You can think of your final deliverable as a final design brief that serves 4 purporses: 
+
+1. Describes your design in enough detail that someone else could conceivably build it both because your document has enough detail to be actionable **and**
+
+2. Someone else would conceivably build it because it makes a persuasive, research-based argument for your approach.
+
+3. Explains enough of your research and motivation such that when questions arise, the readers of your brief can make decisions that fulfill the "spirit" of your idea.
+
+4. Provides a narrative of **your design process** that walks the reader through how you arrived at your final design.
 
 ### Framing + Organizing Research
 - Research questions
@@ -20,31 +22,44 @@ Your brief is also a narrative of **your design process** that walks us through 
 - Identifying your target problem
 - Identifying your target user
 
-### A "Targeted" [Theory of Action](https://github.com/mimiyin/designing-for-education/wiki/Theory-of-Action)
+### A "Targeted" Theory of Action
+- See [Guidelines for Theory of Action]((https://github.com/mimiyin/designing-for-education/wiki/Theory-of-Action))
+
 Your Theory of Action should answer the following questions:
 - How does your solution solve the problem?
 - How is your solution a reflection of insights gained from your research, user interviews and testing?
 
+### Self-experimentation + Post-mortem
+- See Lay of the Land Presentations + [Rubric for Post-mortem](https://github.com/mimiyin/designing-for-education/wiki/Rubric-for-Post-Mortem-on-%22Presentations%22)
+- What did you learn about the teaching process? Both preparing for the lesson and leading it in class?
+
+### Experiment and Evaluation Rubric
+- See [Approaches to Pedagogy Experiment](https://github.com/mimiyin/designing-for-education/wiki/Guidelines:-Approaches-to-Pedagogy-Experiment)
+- Describe your experiment? What were the variables? What was controlled?
+- What conclusions were you able to draw?
+- What was inconclusive and needed further investigation?
+
+### Paper Prototype + User Test + Analysis
+- What did you prototype?
+- What were your big questions?
+- What insights did you gain?
+- What needed further testing?
+
+### RFP: Feature (Affordances) List for your MVP: Minimum Viable Product
+- Describe your user ecosystem (user roles). Who are the users, what can they do?
+- What are your key user stories, your key must-have features?
+ 
 ### Interview with or about your Target User
 - Your Questions + Their Answers
 - Include a Workflow Storyboard/Diagram of your Target User's if that helps you visualize their answers.
+- What insights did you gain from your interview?
 - What follow-up questions you would ask if you could interview them again?
 
-### Product Comparison and Evaluation Rubric
-- a la Approaches to Annotation
-
-### Self-experiment + Post-mortem
-- a la Lay of the Land Presentations + Post-mortem
-
-### User Test + Analysis
-
-### Storyboard / Workflow Diagram for User Interaction
-
-### RFP: Feature (Affordances) List for your MVP: Minimum Viable Product
+### Assessment + Data Instrumentation Plan
+- How are you measuring user success?
+- What data are you collecting?
+- How is that data interpreted for the user?
 
 ### Prototypes or Working Demos
-- Functional Spec or Diagram of Functionality
-- Evaluation rubric of your idea compared to status quo + similar products.
-- If you have multiple ideas you will need to compare and contrast them in your evaluation rubric and a one-page write-up
-
-### Assessment + Data Instrumentation Plan
+- Wireframes or interactive front-end prototype.
+- Diagrams of key workflows.
