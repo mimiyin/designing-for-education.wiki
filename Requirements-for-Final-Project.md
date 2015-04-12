@@ -49,7 +49,7 @@ Your Theory of Action should answer the following questions:
 - Describe your user ecosystem (user roles). Who are the users, what can they do?
 - What are your key user stories, your key must-have features?
  
-### Interview with or about your Target User
+### User Interview
 - Your Questions + Their Answers
 - Include a Workflow Storyboard/Diagram of your Target User's if that helps you visualize their answers.
 - What insights did you gain from your interview?
