@@ -1,7 +1,10 @@
-# Week 9: In-Class Experiments / User-Testing & Interview Questions
+# Week 9/10: In-Class Experiments / User-Testing & Interview Questions
 - In-Class Experiments/User-Testing
    - Diego
    - Louis
+   - Aankit
+   - Melissa
+   - Daria
    - Jacklyn
    - Minju
 
