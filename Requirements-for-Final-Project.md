@@ -16,11 +16,10 @@ You can think of your final deliverable as a final design brief that serves 4 pu
 4. Provides a narrative of **your design process** that walks the reader through how you arrived at your final design.
 
 ### Framing + Organizing Research
-- Research questions
-- Research themes
-- Research learnings and takeaways
-- Identifying your target problem
-- Identifying your target user
+- What were your research questions?
+- What were your key learnings and takeaways?
+- What problem did you identify?
+- Who had that problem? (Target User)
 
 ### A "Targeted" Theory of Action
 - See [Guidelines for Theory of Action]((https://github.com/mimiyin/designing-for-education/wiki/Theory-of-Action))
