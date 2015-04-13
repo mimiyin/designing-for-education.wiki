@@ -13,7 +13,7 @@ You can think of your final deliverable as a final design brief that serves 4 pu
 
 3. Explains enough of your research and motivation such that when questions arise, the readers of your brief can make decisions that fulfill the "spirit" of your idea.
 
-4. Provides a narrative of **your design process** that walks the reader through how you arrived at your final design.
+4. Provides a narrative of **your design process** that walks the reader through how you arrived at your final design that "sells us" on your idea. 
 
 ### Framing + Organizing Research
 - What were your research questions?
