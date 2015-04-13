@@ -60,5 +60,7 @@ Your Theory of Action should answer the following questions:
 - How is that data interpreted for the user?
 
 ### Prototypes or Working Demos
-- Wireframes or interactive front-end prototype.
-- Diagrams of key workflows.
+- Walk us step-by-step through at least one workflow of your product. 
+- Wireframes or interactive front-end prototype. 
+- Workflow diagram. 
+- system Diagram, if you are integrating with external services. 
