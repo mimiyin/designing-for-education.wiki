@@ -54,13 +54,13 @@ Your Theory of Action should answer the following questions:
 - What insights did you gain from your interview?
 - What follow-up questions you would ask if you could interview them again?
 
-### Assessment + Data Instrumentation Plan
-- How are you measuring user success?
-- What data are you collecting?
-- How is that data interpreted for the user?
-
 ### Prototypes or Working Demos
 - Walk us step-by-step through at least one workflow of your product. 
 - Wireframes or interactive front-end prototype. 
 - Workflow diagram. 
+
+### Assessment + Data Instrumentation Plan
+- How are you measuring user success?
+- What data are you collecting?
+- How is that data interpreted for the user?
 - system Diagram, if you are integrating with external services. 
