@@ -60,7 +60,7 @@ Post your user test results + workflow storyboard:
    - Minju
    - Jaclyn [PBL Project Management Tool] (https://docs.google.com/a/nyu.edu/presentation/d/1rdbvxWSZxbXzdkGoNG2LWowtJQxeMtH-MHhhb-Cr46M/edit?usp=sharing)
    - Aankit [Aha! UI Screens] (http://www.aantiks.com/2015/03/paper-prototyping-aha/)
-   - Diego
+   - Diego [Math framework] (http://diegoitp.tumblr.com/post/116380881543/paper-prototyping)
 
 # Week 6
 - Brainstorm interaction affordances for your Theory of Action. Aim for at least 10.
