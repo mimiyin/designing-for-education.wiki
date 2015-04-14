@@ -30,7 +30,7 @@ Post your RFPs:
    - Minju
    - Jaclyn [RFP] (https://docs.google.com/a/nyu.edu/document/d/17B6se08DYEKIrLpviOsW7o3pcJ3x7ss_k8-i6ADdtSM/edit?usp=sharing)
    - Aankit [Aha RFP](http://www.aantiks.com/2015/04/teaching-capture-system-rfp/)
-   - Diego
+   - Diego [Math Kit] (http://diegoitp.tumblr.com/post/116381517338/rfp)
 
 # Week 7: Mid-term
 - Flesh out your paper prototype and user-test it with at least 1 person outside of our class.
