@@ -10,7 +10,7 @@
 
 - Post interview questions:
    - [Aankit](http://www.aantiks.com/2015/04/teacher-interview-questions/)
-   - Daria
+   - [Daria] (http://dariarosedesigns.com/interview-questions/)
    - [Melissa](https://docs.google.com/document/d/1wSzCfoqMc0PvXtu8YyUQc9inrIkvXJErAiR2L0O2Z8w/edit)
    - [Diego] (http://diegoitp.tumblr.com/post/116461376313/user-interview-questions)
 
