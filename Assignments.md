@@ -94,7 +94,7 @@ Post your evaluation of your "Motivation App" below.
 
 - Post your documentation below:
    - Aankit [Experiment] (http://www.aantiks.com/2015/03/self-reflection-experiment-results/) | [Theory of Action]  (http://www.aantiks.com/2015/03/theory-of-action/)
-   - Daria
+   - Daria [Experiment version 2] (http://dariarosedesigns.com/experiment-version-2/)
    - Diego
    - [Jacklyn] (https://docs.google.com/a/nyu.edu/spreadsheets/d/1CtIO_sFlfK0nMRUZqNfuiTyyWF33sDHmqhuel4j_ZUU/edit?usp=sharing)
    - [Louis](http://www.louisminsky.com/?q=blog/design-education/initial_experiment) 
