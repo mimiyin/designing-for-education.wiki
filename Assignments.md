@@ -26,7 +26,7 @@
 
 Post your RFPs:
    - Louis [RFP](http://www.louisminsky.com/?q=blog/design-education/rfp)
-   - Daria
+   - Daria [RFP] (http://dariarosedesigns.com/open-badge-project-addon-request-for-proposal/)
    - Melissa
    - Minju
    - Jaclyn [RFP] (https://docs.google.com/a/nyu.edu/document/d/17B6se08DYEKIrLpviOsW7o3pcJ3x7ss_k8-i6ADdtSM/edit?usp=sharing)
