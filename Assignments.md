@@ -1,7 +1,7 @@
 # Week 9/10: In-Class Experiments / User-Testing & Interview Questions
 - In-Class Experiments/User-Testing
    - Diego
-   - Louis
+   - [Louis](http://www.louisminsky.com/?q=blog/design-education/user-interview-questions)
    - Aankit
    - Melissa
    - Daria
