@@ -13,7 +13,10 @@ You can think of your final deliverable as a final design brief that serves 4 pu
 
 3. Explains enough of your research and motivation such that when questions arise, the readers of your brief can make decisions that fulfill the "spirit" of your idea.
 
-4. Provides a narrative of **your design process** that walks the reader through how you arrived at your final design that "sells us" on your idea. 
+4. Provides a narrative of **your design process** that walks the reader through how you arrived at your final design that "sells us" on your idea. Provide visual aids for each twist and turn! (Experiment Results, Prototypes and Mock-ups) 
+
+# What's your aim?
+To build a convincing case for your design, one that convinces your audience of the integrity of your work both in terms of the quality and clarity of your final proposal and through a persuasive recounting of "what you've already tried" and how you learned from it.
 
 ### Framing + Organizing Research
 - What were your research questions?
