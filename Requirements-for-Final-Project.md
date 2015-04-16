@@ -60,6 +60,8 @@ Your Theory of Action should answer the following questions:
 - Workflow diagram. 
    - What are the points of entry? 
       - (e.g. Email/SMS/Mobile/Desktop notifications? User types url? Clicks on bookmark? App icon? Browser add-on button in chrome?)
+   - Where might you lose people?
+       - (e.g. Get distracted by something else? App crash. Click on a "related" link.)
    - Where are the pauses? detours? 
       - (e.g. Interruptions. Look up a word. Favorite. Save for later.)
    - Where are there spirals? 
