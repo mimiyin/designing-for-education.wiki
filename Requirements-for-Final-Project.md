@@ -77,3 +77,20 @@ Your Theory of Action should answer the following questions:
    - How are you measuring user success?
    - What data are you collecting?
    - How is that data interpreted for the user?
+
+### Final Presentation - What's the point?
+You can think of your presentation as a “pitch” to them. Persuade them with both the clarity and credibility of your idea, backed by the past 10 weeks of research, experimentation and testing!
+
+Aim for 10 minutes.
+
+####What’s the problem you’re trying to solve? What’s your Theory of Action?
+
+####Present your solution. (Does it have a name? - It’s okay if it’s untitled for now.)
+- Demo key functionality.
+- Walk us through at least one key workflows, step-by-step.
+- Walk us through a high-level “workflow diagram” of your solution.
+
+####Tell the story of how you got there.
+- What were your key insights from your research experiments, prototypes, user tests, interviews, etc?
+- Give us visual aids to illustrate these insights. Mock-ups of designs you tried and discarded, experiment results, etc.
+- Any major turning points? pivots? Why did you change direction?
