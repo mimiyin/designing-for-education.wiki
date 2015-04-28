@@ -1,3 +1,12 @@
+# Post links to final documentation!
+   - Louis
+   - Aankit
+   - Melissa
+   - Daria
+   - Jacklyn
+   - Minju
+   - Diego
+
 # Week 9/10: In-Class Experiments / User-Testing & Interview Questions
 - In-Class Experiments/User-Testing
    - Louis
