@@ -1,5 +1,5 @@
 # Post links to final documentation!
-   - Louis
+   - Louis [IDE / LMS] (http://www.louisminsky.com/?q=blog/design-education/project-links)
    - Aankit
    - Melissa
    - Daria [DIY Education] (http://dariarosedesigns.com/designing-for-education-final-project/)
