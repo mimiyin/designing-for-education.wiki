@@ -2,7 +2,7 @@
    - Louis
    - Aankit
    - Melissa
-   - Daria
+   - Daria [DIY Education] (http://dariarosedesigns.com/designing-for-education-final-project/)
    - Jacklyn
    - Minju
    - Diego
