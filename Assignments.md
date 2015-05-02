@@ -23,6 +23,7 @@
    - [Melissa](https://docs.google.com/document/d/1wSzCfoqMc0PvXtu8YyUQc9inrIkvXJErAiR2L0O2Z8w/edit)
    - [Diego] (http://diegoitp.tumblr.com/post/116461376313/user-interview-questions)
    - [Louis](http://www.louisminsky.com/?q=blog/design-education/user-interview-questions)
+   - [Minju](http://mjviviana.com/dfe/516)
 
 # Week 8: RFP
 - Look at the [Relay RFP](https://drive.google.com/drive/u/1/#folders/0B_lnhZP0dCt8VHZmOXczYXZGVlk) | [Just the user stories.](https://drive.google.com/drive/u/1/#folders/0B_lnhZP0dCt8VHZmOXczYXZGVlk)
