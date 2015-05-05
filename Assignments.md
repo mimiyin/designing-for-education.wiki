@@ -5,7 +5,7 @@
    - Daria [DIY Education] (http://dariarosedesigns.com/designing-for-education-final-project/)
    - Jacklyn [PBL] (https://drive.google.com/open?id=0B98XOhbctkVsYk94eGdpRVJGUXc&authuser=0)
    - Minju
-   - Diego
+   - Diego [MathKit] (http://diegoitp.tumblr.com/post/118206103963/final-project-derivable)
 
 # Week 9/10: In-Class Experiments / User-Testing & Interview Questions
 - In-Class Experiments/User-Testing
