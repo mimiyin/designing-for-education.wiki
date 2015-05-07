@@ -4,7 +4,7 @@
    - Melissa [VocaSmart] (https://docs.google.com/document/d/17O3pIO4Qy67j7NwcI5ThhIe06jbXVBo6hUFvQ-eNeXo/edit#heading=h.3ztnqthq1l1p)
    - Daria [DIY Education] (http://dariarosedesigns.com/designing-for-education-final-project/)
    - Jacklyn [PBL] (https://drive.google.com/open?id=0B98XOhbctkVsYk94eGdpRVJGUXc&authuser=0)
-   - Minju
+   - Minju [Reading Pen] (http://mjvivianakim.com/ReadingPen_Design.pdf)
    - Diego [MathKit] (http://diegoitp.tumblr.com/post/118206103963/final-project-derivable)
 
 # Week 9/10: In-Class Experiments / User-Testing & Interview Questions
@@ -39,7 +39,7 @@ Post your RFPs:
    - Louis [RFP](http://www.louisminsky.com/?q=blog/design-education/rfp)
    - Daria [RFP] (http://dariarosedesigns.com/open-badge-project-addon-request-for-proposal/)
    - Melissa
-   - Minju
+   - Minju [Product Proposal] (http://mjvivianakim.com/ReadingPen_ProductProposal.pdf)
    - Jaclyn [RFP] (https://docs.google.com/a/nyu.edu/document/d/17B6se08DYEKIrLpviOsW7o3pcJ3x7ss_k8-i6ADdtSM/edit?usp=sharing)
    - Aankit [Aha RFP](http://www.aantiks.com/2015/04/teaching-capture-system-rfp/)
    - Diego [Math Kit] (http://diegoitp.tumblr.com/post/116381517338/rfp)
@@ -69,7 +69,7 @@ Post your user test results + workflow storyboard:
    - Louis [IDEs](http://www.louisminsky.com/?q=blog/design-education/web-ides)
    - Daria [I WAS ALMOST FIRST TO POST] (http://dariarosedesigns.com/a-journey-of-paper-prototyping/)
    - Melissa [Vocabulary learning tool] (http://www.jinumeli.com/VL/607)
-   - Minju
+   - Minju [Reading Pen] (http://mjvivianakim.com/ReadingPen_Design.pdf)
    - Jaclyn [PBL Project Management Tool] (https://docs.google.com/a/nyu.edu/presentation/d/1rdbvxWSZxbXzdkGoNG2LWowtJQxeMtH-MHhhb-Cr46M/edit?usp=sharing)
    - Aankit [Aha! UI Screens] (http://www.aantiks.com/2015/03/paper-prototyping-aha/)
    - Diego [Math framework] (http://diegoitp.tumblr.com/post/116380881543/paper-prototyping)
