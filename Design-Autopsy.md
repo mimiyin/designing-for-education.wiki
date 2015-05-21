@@ -13,3 +13,5 @@
    - How are you measuring user success?
    - What data are you collecting?
    - How is that data interpreted for the user?
+
+### Example Workflow Diagram: Sharing an article from the NYT
