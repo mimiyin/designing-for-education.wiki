@@ -4,7 +4,7 @@ Some people have lots of information but are terrible at sharing it. It’s your
 - Ask for their background and role. How they got there. What they find interesting about it.
 - Provide your own background and what you're interested in getting out of the interview
 
-### Start out broad. 
+### Start out broad. (Avoid Yes/No questions.)
 Give the person space to find their own answer. Sometimes the best information comes out when people misunderstand your question.
 
 ### Provide for-instances to guide them if they get on a cross-town bus.
